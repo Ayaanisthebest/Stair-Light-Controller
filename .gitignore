@@ -1,0 +1,93 @@
+# Arduino IDE generated files
+*.hex
+*.elf
+*.bin
+*.eep
+*.lss
+*.map
+*.sym
+*.a
+*.o
+*.d
+*.eeprom
+*.hex
+*.elf
+*.bin
+*.eep
+*.lss
+*.map
+*.sym
+*.a
+*.o
+*.d
+*.eeprom
+
+# Arduino IDE build folders
+build/
+build-*/
+
+# Arduino IDE temporary files
+*.tmp
+*.swp
+*.swo
+*~
+
+# IDE specific files
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Log files
+*.log
+*.txt
+!requirements.txt
+!LICENSE
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Compiled libraries
+*.a
+*.so
+*.dylib
+*.dll
+
+# Package files
+*.zip
+*.tar.gz
+*.rar
+
+# Documentation build files
+docs/_build/
+docs/.doctrees/
+
+# 3D model temporary files
+*.tmp
+*.temp
+*.stl.bak
+
+# Circuit design files (if using proprietary software)
+*.sch.bak
+*.pcb.bak
+
+# Keep important files
+!README.md
+!LICENSE
+!requirements.txt
+!*.ino
+!*.h
+!*.md
+!examples/**/*.h
+!examples/**/*.ino

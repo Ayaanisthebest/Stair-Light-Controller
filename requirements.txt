@@ -1,0 +1,52 @@
+# Arduino Library Requirements for Stair Light Controller
+# Install these libraries through Arduino IDE Library Manager
+
+# Core WiFi and HTTP libraries (usually included with ESP boards)
+WiFi                    # WiFi connectivity for ESP32/ESP8266
+HTTPClient             # HTTP client for communicating with WLED
+WiFiClient             # WiFi client for network operations
+
+# JSON handling
+ArduinoJson            # JSON parsing and generation for WLED API calls
+                      # Version: 6.x or higher recommended
+                      # Install from: https://github.com/bblanchon/ArduinoJson
+
+# Optional but recommended libraries
+ESPAsyncWebServer      # Async web server for advanced features
+                      # Version: 1.2.3 or higher
+                      # Install from: https://github.com/me-no-dev/ESPAsyncWebServer
+
+AsyncTCP               # Async TCP library for ESP32
+                      # Version: 1.1.1 or higher
+                      # Install from: https://github.com/me-no-dev/AsyncTCP
+
+ESPAsyncTCP            # Async TCP library for ESP8266
+                      # Version: 1.2.2 or higher
+                      # Install from: https://github.com/me-no-dev/ESPAsyncTCP
+
+# Development and debugging libraries
+ArduinoOTA             # Over-the-air updates (included with ESP boards)
+                      # Useful for updating code without physical connection
+
+# Alternative sensor libraries (if not using HC-SR04)
+NewPing                # Alternative ultrasonic sensor library
+                      # Version: 1.9.1 or higher
+                      # Install from: https://github.com/microst/NewPing
+
+# LED control alternatives (if not using WLED)
+FastLED                # Direct LED control library
+                      # Version: 3.5.0 or higher
+                      # Install from: https://github.com/FastLED/FastLED
+
+NeoPixelBus            # Alternative LED control library
+                      # Version: 2.6.7 or higher
+                      # Install from: https://github.com/Makuna/NeoPixelBus
+
+# Installation Instructions:
+# 1. Open Arduino IDE
+# 2. Go to Tools > Manage Libraries
+# 3. Search for each library name
+# 4. Click Install for the latest version
+# 5. Restart Arduino IDE after installation
+
+# Note: Some libraries may have dependencies that will be installed automatically
